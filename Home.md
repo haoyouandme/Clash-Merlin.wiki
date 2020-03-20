@@ -74,7 +74,7 @@ ssh工具：win上Putty/Xshell，Mac上如termius 等，
 
 II. 透明代理设置
 懒得写了，看图片吧。
-
+![](https://camo.githubusercontent.com/eb9b71991ab938a33447a1fb186226ab572c3b2b/68747470733a2f2f747661312e73696e61696d672e636e2f6c617267652f303038327a796270677931676332746c32677367316a333074753161793464332e6a7067)
 
 按需复制粘贴,或者直接下载
 iptable.sh: https://github.com/KOP-XIAO/Clash-Merlin/blob/master/clash-iptable.sh
